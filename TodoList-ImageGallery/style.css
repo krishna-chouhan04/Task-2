@@ -1,0 +1,368 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+/* nav bar */
+.nav-bar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+.nav-logo h2{
+    color: #6366f1;
+    font-weight :700;
+    font-size: 24px;
+}
+
+.nav-bar ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-bar ul li a{
+    text-decoration: none;
+    color: #1e293b;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-bar ul li a:hover{
+    color: #6366f1;
+}
+
+#ham-burger{
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* home section */
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 0;
+    flex-direction: column;
+    color: #f8fafc;
+    margin-top: 80px;
+}
+
+.container h1{
+    font-weight: 700;
+    font-size: 3.5rem;
+    padding: 20px;
+}
+
+.container p{
+    font-size: 20px;
+    max-width: 600px;
+    text-align: center;
+    line-height: 1.5;
+    padding: 20px;
+
+}
+
+/* to do list */
+.flex-container{
+  width: 100%;
+  height: auto;
+  display: flex;
+  padding: 10px;
+}
+
+.todo-app{
+  width: 100%;
+  max-width: 600px;
+  margin: 100px auto 20px;
+  background-color: #f8fafc;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+}
+
+.todo-app h2{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  margin-bottom: 20px;
+}
+
+.todo-app h2 img{
+  width: 30px;
+  margin-left: 10px;
+}
+
+.input-section{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 30px;
+  margin-bottom: 25px;
+  padding-left: 10px;
+  background: #efeef0;
+}
+
+.input-section input{
+  flex: 1;
+  outline: none;
+  border: none;
+  background: transparent;
+  padding: 14px;
+}
+
+.input-section button{
+  border: none;
+  outline: none;
+  padding: 16px 25px;
+  color: #f8fafc;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 0px 30px 30px 0px ;
+  background-color: #6366f1;
+}
+
+#todo-list li{
+  list-style: none;
+  font-size: 17px;
+  padding: 12px 8px 12px 50px;
+  user-select: none;
+  cursor: pointer;
+  position: relative;
+  
+}
+
+#todo-list li::before{
+    content: '';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(images/unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+}
+
+#todo-list li.checked{
+  color: #555;
+  text-decoration: line-through;
+
+}
+
+#todo-list li.checked::before{
+    background-image: url(images/checked.png);
+}
+
+#todo-list li span{
+  position: absolute;
+  right : 0;
+  top:5px;
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+  color: #555;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+}
+
+#todo-list li span:hover{
+  background: #edeef0;
+}
+
+/* image gallery section */
+#img-gallery{
+  width: 70%;
+  height: auto;
+  background-color: #f8fafc;
+  margin: 50px auto 50px;
+  border-radius: 10px;
+  padding: 30px;
+  position: relative;
+}
+
+.gallery-app h2{
+  text-align: start;
+  margin-bottom: 20px;
+}
+
+.gallery-app h2 i{
+  color: #6366f1;
+}
+
+.upload-section{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  background-color: #e8e8e8;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.upload-section input::file-selector-button{
+  outline: none;
+  border: none;
+  background: #6366f1;
+  padding: 10px;
+  border-radius: 10px;
+  color: #f8fafc;
+  cursor: pointer;
+
+}
+
+.upload-section button{
+  outline: none;
+  border: none;
+  background: #585aeb;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: #f8fafc;
+  cursor: pointer;
+}
+
+.gallery{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  width: 100%;
+}
+
+
+.img-container {
+  position: relative;
+  display: inline-block;
+}
+
+.gallery img{
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  font-size: 18px;
+  color: white;
+  background: rgba(0,0,0,0.6);
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  text-align: center;
+  line-height: 22px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.delete-btn:hover {
+  background: rgba(255,0,0,0.8);
+}
+     /* Responsive */
+    @media (max-width: 600px) {
+        
+      .nav-bar ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+         top: 70px;
+        right: 20px;
+        background-color: #f8fafc;
+        width: 200px;
+        border-radius: 8px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        padding: 15px 10px;
+      }
+
+      .nav-bar ul.active {
+        display: flex;
+        animation: slideDown 0.3s ease;
+      }
+
+      #ham-burger {
+        display: block;
+      }
+
+      .container h1 {
+        font-size: 2rem;
+        padding: 0px 20px;
+
+      }
+      .container p {
+        font-size: 13px;
+        padding: 10px 20px;
+      }
+      
+      .todo-app{
+        padding: 30px 20px 60px;
+      }
+      .todo-app h2{
+        font-size: 20px;
+      }
+
+      .input-section{
+        padding-left: 15px;
+      }
+      .input-section input{
+        padding: 10px;
+      }
+
+      .input-section button{
+        padding: 10px 20px;
+        font-size: 12px;
+    }
+
+      #todo-list li{
+        font-size: 13px;
+        padding: 18px 8px 5px 45px;
+      }
+
+      #todo-list li::before{
+        height: 24px;
+        width: 24px;
+      }
+
+      #img-gallery{
+        width: 100%;
+       
+      }
+      
+      .upload-section{
+        flex-direction: column;
+        gap: 10px;    
+      }
+
+      .upload-section button{
+        width: 100%;
+      }
+  } 
+
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  

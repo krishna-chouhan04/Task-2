@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List and Image Gallery</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <header>
+      <nav class="nav-bar">
+        <div class="nav-logo">
+          <h2>My Project</h2>
+        </div>
+
+        <label id="ham-burger"><i class="fa-solid fa-bars"></i></label>
+
+        <ul id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#to-do-list">To-Do List</a></li>
+          <li><a href="#img-gallery">Image Gallery</a></li>
+          <li><a href="/FormValidation/index.html">Contact us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- home section -->
+    <section id="home">
+      <div class="container">
+        <h1>Welcome to My Project</h1>
+        <p>
+          This site has two handy tools — a <strong>To-Do List</strong> and an
+          <strong>Image Gallery</strong>. Use the To-Do List to add, check off,
+          or remove your daily tasks. The Image Gallery lets you upload and
+          manage your favorite photos with ease.
+        </p>
+      </div>
+    </section>
+
+    <!-- To-Do List Section -->
+    <section id="to-do-list">
+      <div class="flex-container">
+        <div class="todo-app">
+          <h2>Dynamic To-do List <img src="images/icon.png" alt="icon"></h2>
+          <div class="input-section">
+            <input type="text" id="todo-input" placeholder="Add a new task..." />
+            <button id="add-btn" onclick="addTask()">Add Task</button>
+          </div>
+          <ul id="todo-list">
+            <!-- <li class="checked">task 1</li>
+            <li>task 2</li>
+            <li>task 3</li> -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+     <section id="img-gallery">
+        <div class="gallery-app">
+          <h2>Image Gallery <i class="fa-solid fa-image"></i></h2>
+          <div class="upload-section">
+            <input type="file" id="image-input" accept="image/*"/>
+            <button id="upload-btn" onclick="uploadImage()">Upload Image</button>
+          </div>
+          <div id="gallery" class="gallery">
+            <!-- Images will be displayed here -->
+              
+          </div>
+        </div>
+     </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
